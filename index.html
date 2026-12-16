@@ -44,7 +44,8 @@
         "email": "mduboef@gmail.com",
         "sameAs": [
             "https://github.com/mduboef",
-            "https://www.linkedin.com/in/mason-duboef-489150164/"
+            "https://www.linkedin.com/in/mason-duboef-489150164/",
+            "https://scholar.google.com/citations?hl=en&user=LHVBY4MAAAAJ"
         ],
         "knowsAbout": ["Reinforcement Learning", "Machine Learning", "Artificial Intelligence", "Computer Science"]
     }
@@ -333,6 +334,13 @@
             width: 25px;
             height: 25px;
             flex-shrink: 0;
+        }
+
+        /* Fit all contact boxes on one line, each sized to its content */
+        @media (min-width: 950px) {
+            .contact-grid {
+                grid-template-columns: repeat(5, auto);
+            }
         }
 
         /* Portfolio Page Styles */
@@ -840,16 +848,22 @@
                             mduboef@umass.edu
                         </div>
                     </a>
-                    <a href="https://github.com/mduboef" target="_blank" class="contact-item">
-                        <img class="contact-icon" src="assets/githubSVG.svg" alt="GitHub">
+                    <a href="https://scholar.google.com/citations?hl=en&amp;user=LHVBY4MAAAAJ" target="_blank" class="contact-item">
+                        <img class="contact-icon" src="assets/googleScholarSVG.svg" alt="Google Scholar">
                         <div>
-                            <strong>GitHub</strong><br>
+                            <strong>Google Scholar</strong><br>
                         </div>
                     </a>
                     <a href="https://www.linkedin.com/in/mason-duboef-489150164/" target="_blank" class="contact-item">
                         <img class="contact-icon" src="assets/linkedinSVG.svg" alt="LinkedIn">
                         <div>
                             <strong>LinkedIn</strong><br>
+                        </div>
+                    </a>
+                    <a href="https://github.com/mduboef" target="_blank" class="contact-item">
+                        <img class="contact-icon" src="assets/githubSVG.svg" alt="GitHub">
+                        <div>
+                            <strong>GitHub</strong><br>
                         </div>
                     </a>
                 </div>
